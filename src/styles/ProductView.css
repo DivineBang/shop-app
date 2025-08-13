@@ -1,0 +1,117 @@
+.product-view-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.back-button {
+  margin-bottom: 15px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #1565c0;
+}
+
+.product-view-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.edit-button {
+  margin: 10px 0 20px 0;
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background-color: #45a049;
+}
+
+/* Comments section */
+.comments-list {
+  list-style: none;
+  padding: 0;
+  max-height: 250px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comments-list li {
+  padding: 8px 12px;
+  background-color: #f1f1f1;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.comment-date {
+  margin-right: 15px;
+  font-size: 0.8em;
+  color: #555;
+}
+
+.delete-comment-button {
+  padding: 4px 8px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-comment-button:hover {
+  background-color: #d32f2f;
+}
+
+/* Add comment */
+.add-comment-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.add-comment-container input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.add-comment-container input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25,118,210,0.5);
+}
+
+.add-comment-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+.add-comment-button:hover {
+  background-color: #1565c0;
+}

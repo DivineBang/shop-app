@@ -1,0 +1,26 @@
+.products-list-container {
+  padding: 20px;
+}
+
+.add-button {
+  padding: 8px 15px;
+  border-radius: 4px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #218838;
+}
+
+.sort-container {
+  margin: 20px 0;
+}
+label{
+  margin-right: 10px;
+}
+select{
+  padding: 5px 10px;
+}
